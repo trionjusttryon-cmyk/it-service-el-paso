@@ -1,4 +1,3 @@
-GCS IT Service
 GCS IT is a trusted provider of managed IT services, cybersecurity, VoIP solutions, and technology support for businesses in El Paso, Texas, and surrounding areas.
 About Us
 
